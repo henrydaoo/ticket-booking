@@ -728,4 +728,3 @@ performance/       k6 scenarios and correctness verifiers
 docs/              Requirements, architecture, release, and deployment docs
 .github/           CI/CD workflows and repository instructions
 ```
-**
